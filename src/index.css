@@ -1,0 +1,662 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  scroll-behavior: smooth;
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+:root {
+  --pri: white;
+  --sec: black;
+  --tri: gray;
+  --padd-1: 1.5rem;
+  --txt-1: 1.7rem;
+}
+
+main nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--padd-1);
+}
+main nav h1 {
+  font-weight: 500;
+  font-size: var(--txt-1);
+}
+main nav .anchor {
+  display: flex;
+  justify-content: space-around;
+  gap: 3rem;
+}
+main nav .anchor a {
+  text-decoration: none;
+  transition: all ease-out 0.5s;
+  color: var(--sec);
+}
+main nav .anchor button {
+  padding: 0.5rem;
+  border-radius: 5rem;
+  border-color: 1px solid gray;
+  transition: all ease-out 0.5s;
+  background: none;
+}
+main nav .anchor button:hover {
+  scale: 1.2;
+}
+main nav .anchor a:hover {
+  scale: 1.3;
+}
+main nav button {
+  padding: 0.5rem;
+  border-radius: 5rem;
+  background-color: black;
+  color: var(--pri);
+  transition: all ease-out 0.5s;
+  font-weight: 400;
+  cursor: pointer;
+}
+main nav button i {
+  display: inline-block;
+  transition: all ease-out 0.5s;
+}
+main nav button:hover {
+  scale: 1.1;
+}
+main nav button:hover i {
+  transform: rotate(45deg);
+}
+main .Home {
+  margin: var(--padd-1);
+  border-radius: 1rem;
+  background-position: center;
+  background-size: cover;
+  background-image: url("https://padelsouq.com/cdn/shop/articles/master-the-basics-of-padel-the-fundamentals-and-rules-padelsouq_2048x.png?v=1727684182");
+  color: var(--pri);
+}
+main .Home .inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem;
+}
+main .Home .inner h1 {
+  font-size: 3rem;
+  font-weight: 200;
+}
+main .Home .inner h3 {
+  font-weight: 300;
+}
+main .Home .inner .pl {
+  padding-bottom: 2rem;
+}
+main .Home .inner button {
+  margin-top: 1.5rem;
+  padding: 0.5rem;
+  border-radius: 5rem;
+  border-color: 1px solid gray;
+  transition: all ease-out 0.5s;
+  background-color: black;
+  color: var(--pri);
+  cursor: pointer;
+  border: none;
+  font-size: 1rem;
+  font-weight: 100;
+}
+main .Home .inner button:hover {
+  scale: 1.1;
+}
+main .Home .glass {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--padd-1);
+}
+main .Home .glass .training-banner {
+  display: flex;
+  align-items: center;
+  font-family: sans-serif;
+}
+main .Home .glass .training-banner .text-section h2 {
+  font-weight: 100;
+  font-size: 0.9rem;
+  line-height: 1.3;
+}
+main .Home .glass .training-banner .avatar-glass-box {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: 10px;
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50px;
+}
+main .Home .glass .training-banner .avatar-glass-box img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  /* Image ko poora gol (circle) banane ke liye */
+  -o-object-fit: cover;
+     object-fit: cover;
+  border: 2px solid white;
+  /* Har image ke aas-paas white border */
+}
+main .Home .glass .training-banner .avatar-glass-box img + img {
+  margin-left: -10px;
+  /* Image ko left side khiska kar pichli image par chadha dega */
+}
+main .Home .glass .social a {
+  color: var(--pri);
+  padding-right: 1rem;
+  font-weight: 300;
+  display: inline-block;
+  transition: all ease-out 0.5s;
+}
+main .Home .glass .social a i {
+  display: inline-block;
+  transition: all ease-out 0.5s;
+}
+main .Home .glass .social a:hover {
+  scale: 1.1;
+}
+main .Home .glass .social a:hover i {
+  transform: rotate(45deg);
+}
+
+/* --- About Section Styles --- */
+#about-section {
+  padding: 5rem var(--padd-1);
+  background-color: #f8f9fa; /* Light background for the section */
+}
+
+.about-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 4rem;
+}
+
+.about-badge {
+  display: inline-block;
+  padding: 0.5rem 1.5rem;
+  border-radius: 50px;
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.about-header h2 {
+  font-size: 1.8rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--sec);
+  max-width: 800px;
+}
+
+/* Cards Container */
+.about-cards {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 5rem;
+}
+
+.card {
+  flex: 1;
+  border-radius: 2rem;
+  overflow: hidden;
+}
+
+/* Card 1: Dark Blue Card */
+.dark-card {
+  background-color: #0a1128; /* Dark blue from design */
+  color: white;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.dark-card .card-icon {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.dark-card p {
+  font-size: 1.3rem;
+  line-height: 1.5;
+  margin-bottom: 3rem;
+  font-weight: 300;
+}
+
+.dark-card .highlight {
+  font-weight: 500;
+}
+
+.game-mode-toggle {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.1rem;
+  font-weight: 300;
+}
+
+/* Toggle Switch Styles */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 26px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 34px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #2196F3;
+}
+
+input:checked + .slider:before {
+  transform: translateX(24px);
+}
+
+/* Card 2: Image Card */
+.image-card {
+  position: relative;
+}
+
+.image-card img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.overlay-button {
+  position: absolute;
+  bottom: 3rem;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.8rem 2rem;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 50px;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 400;
+  white-space: nowrap;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* Card 3: Stats Card */
+.stats-card {
+  background-color: white;
+  padding: 3rem;
+  color: var(--sec);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.stats-header h3 {
+  font-size: 3rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.stats-header p {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+
+.stats-desc {
+  color: gray;
+  line-height: 1.5;
+  margin-bottom: 3rem;
+}
+
+.skill-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.progress-dots {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #e0e0e0;
+}
+
+.dot.filled {
+  background-color: #2196F3; /* Blue for filled dots */
+}
+
+/* Bottom Stats Section */
+.bottom-stats h3 {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin-bottom: 3rem;
+  color: var(--sec);
+}
+
+.stats-grid {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.stat-item h4 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.stat-item p {
+  color: gray;
+  font-size: 1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .about-cards {
+    flex-direction: column;
+  }
+  .card {
+    min-height: 400px; /* Ensure cards have height when stacked */
+  }
+  .stats-grid {
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+  .stat-item {
+    flex: 1 1 40%; /* Two items per row on smaller screens */
+  }
+}
+
+/* --- Services Section Styles --- */
+.services-section {
+    padding: 6rem var(--padd-1);
+    background-color: var(--pri); /* White background to match image */
+}
+
+.services-container {
+    display: flex;
+    gap: 2rem;
+    align-items: stretch;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Left Info Column */
+.services-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding-right: 2rem;
+}
+
+.services-info .badge {
+    display: inline-block;
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    font-size: 0.9rem;
+    color: var(--sec);
+    margin-bottom: 2rem;
+}
+
+.services-info h2 {
+    font-size: 1.8rem;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--sec);
+    margin-bottom: 3rem;
+}
+
+.explore-btn {
+    padding: 1rem 2rem;
+    background-color: #0a1128; /* Dark navy color */
+    color: white;
+    border-radius: 50px;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.explore-btn:hover {
+    transform: scale(1.05);
+}
+
+/* Middle Column: Large Card */
+.large-card {
+    flex: 1.2; /* Make the middle card slightly wider */
+    border-radius: 2rem;
+    overflow: hidden;
+    position: relative;
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.large-card .card-content {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2.5rem;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.6) 100%);
+}
+
+.card-badge.frosted {
+    align-self: flex-start;
+    padding: 0.5rem 1.5rem;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50px;
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+.large-card .bottom-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+}
+
+.large-card h3 {
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 400;
+    line-height: 1.4;
+    max-width: 70%;
+}
+
+.icon-btn.dark {
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    font-size: 1.2rem;
+}
+
+.icon-btn.dark:hover {
+    transform: scale(1.1);
+}
+
+/* Right Column: Split Card */
+.split-card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.split-top {
+    position: relative;
+    border-radius: 2rem;
+    overflow: hidden;
+    flex: 1; /* Take up top half */
+    min-height: 220px;
+}
+
+.split-top .card-content {
+    position: relative;
+    z-index: 2;
+    padding: 2rem;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.5) 100%);
+}
+
+.split-top .overlay-title {
+    color: white;
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+
+.split-bottom {
+    padding: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex: 0.8;
+}
+
+.split-bottom p {
+    font-size: 1.1rem;
+    color: var(--sec);
+    line-height: 1.5;
+}
+
+.navigation-btns {
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-btn {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 1px solid #ccc;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    color: var(--sec);
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    background-color: #f0f0f0;
+    border-color: #aaa;
+}
+
+
+
+@media (max-width: 1024px) {
+  .about-header {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .about-header h2 {
+    font-size: 1.4rem;
+  }
+  .services-container {
+        flex-direction: column;
+    }
+    .services-info {
+        padding-right: 0;
+    }
+    .large-card {
+        min-height: 400px;
+    }
+    .split-top {
+        min-height: 250px;
+    }
+}/*# sourceMappingURL=index.css.map */
